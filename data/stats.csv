@@ -1,11 +1,11 @@
 stat,key,value
-watch_year,ALL_TIME,290
-watch_year,2026,103
+watch_year,ALL_TIME,291
+watch_year,2026,104
 watch_year,2025,101
 watch_year,2024,82
 watch_year,2023,4
-runtime,known_watches,289
-runtime,total_minutes,29376
+runtime,known_watches,290
+runtime,total_minutes,29476
 director,Agnès Varda,9
 director,Alfred Hitchcock,8
 director,Jafar Panahi,8
@@ -75,6 +75,7 @@ director,Buster Keaton,1
 director,Céline Sciamma,1
 director,Chad Stahelski,1
 director,Charles Laughton,1
+director,Chris Marker,1
 director,Christian-Jaque,1
 director,Danny DeVito,1
 director,David Mirkin,1
@@ -191,7 +192,7 @@ director,Yorgos Lanthimos,1
 director,Yurii Illienko,1
 director,Yuval Abraham,1
 language,en,125
-language,fr,41
+language,fr,42
 language,ja,23
 language,fa,13
 language,it,13
@@ -241,7 +242,7 @@ companion,Jocelyn,1
 companion,Meg,1
 companion,Rohin,1
 companion,Vanshita,1
-location,Home,90
+location,Home,91
 location,600 Park Pl,75
 location,Metrograph,49
 location,BAM,27
@@ -261,7 +262,7 @@ location,Flight to London,1
 location,Philadelphia Airbnb,1
 location,Prince Charles Cinema,1
 location,The Beverley Las Vegas,1
-release_decade,1980s,48
+release_decade,1980s,49
 release_decade,1990s,44
 release_decade,1970s,41
 release_decade,1960s,38
