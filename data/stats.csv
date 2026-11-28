@@ -1,11 +1,11 @@
 stat,key,value
-watch_year,ALL_TIME,291
-watch_year,2026,104
+watch_year,ALL_TIME,292
+watch_year,2026,105
 watch_year,2025,101
 watch_year,2024,82
 watch_year,2023,4
-runtime,known_watches,290
-runtime,total_minutes,29476
+runtime,known_watches,291
+runtime,total_minutes,29651
 director,Agnès Varda,9
 director,Alfred Hitchcock,8
 director,Jafar Panahi,8
@@ -44,6 +44,7 @@ director,Jean-Luc Godard,2
 director,John Waters,2
 director,Juraj Herz,2
 director,Ken Russell,2
+director,Lance Oppenheim,2
 director,Mario Bava,2
 director,Masahiro Shinoda,2
 director,Michael Powell,2
@@ -134,7 +135,6 @@ director,Kathryn Bigelow,1
 director,Kevin Walker,1
 director,Kleber Mendonça Filho,1
 director,Lana Wachowski,1
-director,Lance Oppenheim,1
 director,Larisa Shepitko,1
 director,Lawrence Ah Mon,1
 director,Leos Carax,1
@@ -155,6 +155,7 @@ director,Michael Almereyda,1
 director,Michael Haneke,1
 director,Mike Nichols,1
 director,Mojtaba Mirtahmasb,1
+director,Nathan Fielder,1
 director,Ngozi Onwurah,1
 director,Norman Jewison,1
 director,Orson Welles,1
@@ -191,7 +192,7 @@ director,Wei Shujun,1
 director,Yorgos Lanthimos,1
 director,Yurii Illienko,1
 director,Yuval Abraham,1
-language,en,125
+language,en,126
 language,fr,42
 language,ja,23
 language,fa,13
@@ -213,7 +214,7 @@ language,ml,1
 language,no,1
 language,uk,1
 companion,Lee,17
-companion,Eli,15
+companion,Eli,16
 companion,Isabel,14
 companion,Varnica,14
 companion,Jack,12
@@ -245,7 +246,7 @@ companion,Vanshita,1
 location,Home,91
 location,600 Park Pl,75
 location,Metrograph,49
-location,BAM,27
+location,BAM,28
 location,Film Forum,14
 location,Lee and Isabel's Apartment,8
 location,Arverne Cinema,4
@@ -266,7 +267,7 @@ release_decade,1980s,49
 release_decade,1990s,44
 release_decade,1970s,41
 release_decade,1960s,38
-release_decade,2020s,31
+release_decade,2020s,32
 release_decade,1950s,28
 release_decade,2000s,24
 release_decade,1940s,14
