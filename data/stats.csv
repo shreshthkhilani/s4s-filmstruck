@@ -1,11 +1,11 @@
 stat,key,value
-watch_year,ALL_TIME,292
-watch_year,2026,105
+watch_year,ALL_TIME,293
+watch_year,2026,106
 watch_year,2025,101
 watch_year,2024,82
 watch_year,2023,4
-runtime,known_watches,291
-runtime,total_minutes,29651
+runtime,known_watches,292
+runtime,total_minutes,29732
 director,Agnès Varda,9
 director,Alfred Hitchcock,8
 director,Jafar Panahi,8
@@ -59,6 +59,7 @@ director,William Friedkin,2
 director,Wim Wenders,2
 director,Wong Kar-Wai,2
 director,Youssef Chahine,2
+director,Abel Ferrara,1
 director,Alan J. Pakula,1
 director,Alice Rohrwacher,1
 director,Andrei Tarkovsky,1
@@ -192,7 +193,7 @@ director,Wei Shujun,1
 director,Yorgos Lanthimos,1
 director,Yurii Illienko,1
 director,Yuval Abraham,1
-language,en,126
+language,en,127
 language,fr,42
 language,ja,23
 language,fa,13
@@ -243,7 +244,7 @@ companion,Jocelyn,1
 companion,Meg,1
 companion,Rohin,1
 companion,Vanshita,1
-location,Home,91
+location,Home,92
 location,600 Park Pl,75
 location,Metrograph,49
 location,BAM,28
@@ -263,7 +264,7 @@ location,Flight to London,1
 location,Philadelphia Airbnb,1
 location,Prince Charles Cinema,1
 location,The Beverley Las Vegas,1
-release_decade,1980s,49
+release_decade,1980s,50
 release_decade,1990s,44
 release_decade,1970s,41
 release_decade,1960s,38
