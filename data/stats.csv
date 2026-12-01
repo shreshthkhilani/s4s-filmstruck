@@ -1,11 +1,11 @@
 stat,key,value
-watch_year,ALL_TIME,293
-watch_year,2026,106
+watch_year,ALL_TIME,294
+watch_year,2026,107
 watch_year,2025,101
 watch_year,2024,82
 watch_year,2023,4
-runtime,known_watches,292
-runtime,total_minutes,29732
+runtime,known_watches,293
+runtime,total_minutes,29822
 director,Agnès Varda,9
 director,Alfred Hitchcock,8
 director,Jafar Panahi,8
@@ -100,6 +100,7 @@ director,George Miller,1
 director,Georges Franju,1
 director,Giuseppe De Santis,1
 director,Gordon Parks Jr.,1
+director,Govindan Aravindan,1
 director,Gurinder Chadha,1
 director,Gus Van Sant,1
 director,Halina Reijn,1
@@ -208,10 +209,10 @@ language,cs,5
 language,sv,4
 language,ar,3
 language,ko,2
+language,ml,2
 language,pt,2
 language,ru,2
 language,da,1
-language,ml,1
 language,no,1
 language,uk,1
 companion,Lee,17
@@ -244,7 +245,7 @@ companion,Jocelyn,1
 companion,Meg,1
 companion,Rohin,1
 companion,Vanshita,1
-location,Home,92
+location,Home,93
 location,600 Park Pl,75
 location,Metrograph,49
 location,BAM,28
@@ -266,7 +267,7 @@ location,Prince Charles Cinema,1
 location,The Beverley Las Vegas,1
 release_decade,1980s,50
 release_decade,1990s,44
-release_decade,1970s,41
+release_decade,1970s,42
 release_decade,1960s,38
 release_decade,2020s,32
 release_decade,1950s,28
