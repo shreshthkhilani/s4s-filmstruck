@@ -1,11 +1,11 @@
 stat,key,value
-watch_year,ALL_TIME,297
-watch_year,2026,110
+watch_year,ALL_TIME,298
+watch_year,2026,111
 watch_year,2025,101
 watch_year,2024,82
 watch_year,2023,4
-runtime,known_watches,296
-runtime,total_minutes,30115
+runtime,known_watches,297
+runtime,total_minutes,30177
 director,Agnès Varda,9
 director,Alfred Hitchcock,8
 director,Jafar Panahi,8
@@ -36,6 +36,7 @@ director,Tsai Ming-liang,3
 director,Barry Sonnenfeld,2
 director,Bong Joon Ho,2
 director,Carl Theodor Dreyer,2
+director,Chris Marker,2
 director,Edward Yang,2
 director,Elaine May,2
 director,Emeric Pressburger,2
@@ -79,7 +80,6 @@ director,Buster Keaton,1
 director,Céline Sciamma,1
 director,Chad Stahelski,1
 director,Charles Laughton,1
-director,Chris Marker,1
 director,Christian-Jaque,1
 director,Danny DeVito,1
 director,David Mirkin,1
@@ -197,7 +197,7 @@ director,Yorgos Lanthimos,1
 director,Yurii Illienko,1
 director,Yuval Abraham,1
 language,en,130
-language,fr,42
+language,fr,43
 language,ja,23
 language,fa,13
 language,it,13
@@ -247,7 +247,7 @@ companion,Jocelyn,1
 companion,Meg,1
 companion,Rohin,1
 companion,Vanshita,1
-location,Home,96
+location,Home,97
 location,600 Park Pl,75
 location,Metrograph,49
 location,BAM,28
@@ -272,7 +272,7 @@ release_decade,1990s,45
 release_decade,1970s,43
 release_decade,1960s,39
 release_decade,2020s,32
-release_decade,1950s,28
+release_decade,1950s,29
 release_decade,2000s,24
 release_decade,1940s,14
 release_decade,1930s,10
