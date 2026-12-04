@@ -1,11 +1,11 @@
 stat,key,value
-watch_year,ALL_TIME,294
-watch_year,2026,107
+watch_year,ALL_TIME,297
+watch_year,2026,110
 watch_year,2025,101
 watch_year,2024,82
 watch_year,2023,4
-runtime,known_watches,293
-runtime,total_minutes,29822
+runtime,known_watches,296
+runtime,total_minutes,30115
 director,Agnès Varda,9
 director,Alfred Hitchcock,8
 director,Jafar Panahi,8
@@ -51,6 +51,7 @@ director,Michael Powell,2
 director,Michelangelo Antonioni,2
 director,Paul Schrader,2
 director,Rainer Werner Fassbinder,2
+director,Richard Irving,2
 director,Satoshi Kon,2
 director,Shinji Sōmai,2
 director,Todd Haynes,2
@@ -72,6 +73,7 @@ director,Benjamin Christensen,1
 director,Bette Gordon,1
 director,Bill Gunn,1
 director,Blake Edwards,1
+director,Brian De Palma,1
 director,Brian Henson,1
 director,Buster Keaton,1
 director,Céline Sciamma,1
@@ -194,7 +196,7 @@ director,Wei Shujun,1
 director,Yorgos Lanthimos,1
 director,Yurii Illienko,1
 director,Yuval Abraham,1
-language,en,127
+language,en,130
 language,fr,42
 language,ja,23
 language,fa,13
@@ -245,7 +247,7 @@ companion,Jocelyn,1
 companion,Meg,1
 companion,Rohin,1
 companion,Vanshita,1
-location,Home,93
+location,Home,96
 location,600 Park Pl,75
 location,Metrograph,49
 location,BAM,28
@@ -266,9 +268,9 @@ location,Philadelphia Airbnb,1
 location,Prince Charles Cinema,1
 location,The Beverley Las Vegas,1
 release_decade,1980s,50
-release_decade,1990s,44
-release_decade,1970s,42
-release_decade,1960s,38
+release_decade,1990s,45
+release_decade,1970s,43
+release_decade,1960s,39
 release_decade,2020s,32
 release_decade,1950s,28
 release_decade,2000s,24

@@ -87,6 +87,7 @@ tmdbId,title,director,releaseYear,language,posterPath,runtimeMinutes
 8220,Dark Habits,Pedro Almodóvar,1983,es,/AB9cm20W0lGebbI39swUmdYZAV.jpg,100
 8221,What Have I Done to Deserve This?,Pedro Almodóvar,1984,es,/fcvNzyRQnzgUm31mpRhrq5L7nkY.jpg,102
 8333,The Taking of Pelham One Two Three,Joseph Sargent,1974,en,/vNhywp9w1DVG6BytxKp4kjtaaGC.jpg,105
+8688,Snake Eyes,Brian De Palma,1998,en,/brZWaM3lXPz3zXxNigsAybthftk.jpg,98
 9056,Police Story,Jackie Chan,1985,cn,/1eFB0Iy1TMU4VO5hMcoCE064JAT.jpg,99
 9303,Bound,"Lana Wachowski,Lilly Wachowski",1996,en,/9qAy6UWVw44dGrsyKrdEMt5qIUM.jpg,105
 9447,Babe: Pig in the City,George Miller,1998,en,/glO6LcTWUZcbxWT2SB4eRDnFSsP.jpg,96
@@ -250,9 +251,11 @@ tmdbId,title,director,releaseYear,language,posterPath,runtimeMinutes
 279753,Alma's Rainbow,Ayoka Chenzira,1994,en,/8GZDm92ULq5qhxq7J4V9lkvCAhk.jpg,89
 287877,"First Case, Second Case",Abbas Kiarostami,1979,fa,/bIBq8cMx0gfGIYyspI3XgoT0PNl.jpg,53
 320006,Taxi,Jafar Panahi,2015,fa,/lY2RW6pxRYyPmrgUF0rjqbeAnTu.jpg,81
+360627,Ransom for a Dead Man,Richard Irving,1972,en,/wxiOUKGqkfH9CsTOU2FfEa1qSkQ.jpg,95
 374052,The Love Witch,Anna Biller,2016,en,/q6mZjCwGn9KCTrStTRM88pui0is.jpg,121
 398027,The Cruz Brothers and Miss Malloy,Kathleen Collins,1980,en,/hv1fOjFLxBWufD3cXtaZ4Qhn5Tr.jpg,49
 474948,How Can It Be,Mira Nair,2008,en,/tR8dPYsfqlEcYTf0X4BfVSJ062v.jpg,9
+509109,Prescription: Murder,Richard Irving,1968,en,/oPhVsLaSPgSsUPqkFa1DWk1aUlV.jpg,100
 517731,3 Faces,Jafar Panahi,2018,fa,/clpmeXLRg65zGGP1zoyYOLIakQG.jpg,100
 560016,Monkey Man,Dev Patel,2024,en,/4lhR4L2vzzjl68P1zJyCH755Oz4.jpg,122
 696506,Mickey 17,Bong Joon Ho,2025,en,/edKpE9B5qN3e559OuMCLZdW1iBZ.jpg,137
