@@ -1,17 +1,17 @@
 stat,key,value
-watch_year,ALL_TIME,298
-watch_year,2026,111
+watch_year,ALL_TIME,300
+watch_year,2026,113
 watch_year,2025,101
 watch_year,2024,82
 watch_year,2023,4
-runtime,known_watches,297
-runtime,total_minutes,30177
+runtime,known_watches,299
+runtime,total_minutes,30384
 director,Agnès Varda,9
 director,Alfred Hitchcock,8
 director,Jafar Panahi,8
+director,Satyajit Ray,8
 director,Dario Argento,7
 director,Pedro Almodóvar,7
-director,Satyajit Ray,7
 director,Abbas Kiarostami,5
 director,Mikio Naruse,5
 director,Akira Kurosawa,4
@@ -193,18 +193,19 @@ director,Tim Burton,1
 director,Tobe Hooper,1
 director,Vishal Bhardwaj,1
 director,Wei Shujun,1
+director,Woody Allen,1
 director,Yorgos Lanthimos,1
 director,Yurii Illienko,1
 director,Yuval Abraham,1
-language,en,130
+language,en,131
 language,fr,43
 language,ja,23
 language,fa,13
 language,it,13
 language,zh,13
 language,de,12
+language,bn,8
 language,es,8
-language,bn,7
 language,cn,6
 language,hi,6
 language,cs,5
@@ -223,9 +224,9 @@ companion,Isabel,14
 companion,Varnica,14
 companion,Jack,12
 companion,Yash,10
-companion,Berna,5
+companion,Berna,6
+companion,Ted,6
 companion,Javishth,5
-companion,Ted,5
 companion,Kunal,4
 companion,Gabriel,3
 companion,Gavi,3
@@ -245,11 +246,14 @@ companion,Adrian,1
 companion,August,1
 companion,Jocelyn,1
 companion,Meg,1
+companion,Nina,1
+companion,Nora,1
 companion,Rohin,1
+companion,Ruth,1
 companion,Vanshita,1
 location,Home,97
 location,600 Park Pl,75
-location,Metrograph,49
+location,Metrograph,50
 location,BAM,28
 location,Film Forum,14
 location,Lee and Isabel's Apartment,8
@@ -266,10 +270,11 @@ location,Diane’s apartment,1
 location,Flight to London,1
 location,Philadelphia Airbnb,1
 location,Prince Charles Cinema,1
+location,Ted and Berna's house,1
 location,The Beverley Las Vegas,1
 release_decade,1980s,50
-release_decade,1990s,45
-release_decade,1970s,43
+release_decade,1990s,46
+release_decade,1970s,44
 release_decade,1960s,39
 release_decade,2020s,32
 release_decade,1950s,29
