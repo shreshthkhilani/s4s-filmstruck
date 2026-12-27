@@ -1,11 +1,11 @@
 stat,key,value
-watch_year,ALL_TIME,300
-watch_year,2026,113
+watch_year,ALL_TIME,303
+watch_year,2026,116
 watch_year,2025,101
 watch_year,2024,82
 watch_year,2023,4
-runtime,known_watches,299
-runtime,total_minutes,30384
+runtime,known_watches,302
+runtime,total_minutes,30680
 director,Agnès Varda,9
 director,Alfred Hitchcock,8
 director,Jafar Panahi,8
@@ -22,6 +22,7 @@ director,Gregg Araki,4
 director,Robert Altman,4
 director,Werner Herzog,4
 director,Claire Denis,3
+director,Emeric Pressburger,3
 director,Éric Rohmer,3
 director,Francis Ford Coppola,3
 director,Ingmar Bergman,3
@@ -30,6 +31,7 @@ director,Jean Cocteau,3
 director,Jean Renoir,3
 director,King Hu,3
 director,Marcel Carné,3
+director,Michael Powell,3
 director,Mira Nair,3
 director,Nobuhiko Obayashi,3
 director,Tsai Ming-liang,3
@@ -39,7 +41,6 @@ director,Carl Theodor Dreyer,2
 director,Chris Marker,2
 director,Edward Yang,2
 director,Elaine May,2
-director,Emeric Pressburger,2
 director,Fritz Lang,2
 director,Jean-Luc Godard,2
 director,John Waters,2
@@ -48,7 +49,6 @@ director,Ken Russell,2
 director,Lance Oppenheim,2
 director,Mario Bava,2
 director,Masahiro Shinoda,2
-director,Michael Powell,2
 director,Michelangelo Antonioni,2
 director,Paul Schrader,2
 director,Rainer Werner Fassbinder,2
@@ -120,6 +120,7 @@ director,Jane Schoenbrun,1
 director,Jay Roach,1
 director,Jean-Pierre Jeunet,1
 director,Jean-Pierre Melville,1
+director,Jesse Eisenberg,1
 director,Jia Zhangke,1
 director,Jim Jarmusch,1
 director,Joachim Trier,1
@@ -192,12 +193,13 @@ director,Terrence Malick,1
 director,Tim Burton,1
 director,Tobe Hooper,1
 director,Vishal Bhardwaj,1
+director,W.S. Van Dyke,1
 director,Wei Shujun,1
 director,Woody Allen,1
 director,Yorgos Lanthimos,1
 director,Yurii Illienko,1
 director,Yuval Abraham,1
-language,en,131
+language,en,134
 language,fr,43
 language,ja,23
 language,fa,13
@@ -218,14 +220,14 @@ language,ru,2
 language,da,1
 language,no,1
 language,uk,1
-companion,Lee,17
+companion,Lee,18
 companion,Eli,16
 companion,Isabel,14
 companion,Varnica,14
 companion,Jack,12
 companion,Yash,10
-companion,Berna,6
-companion,Ted,6
+companion,Berna,7
+companion,Ted,7
 companion,Javishth,5
 companion,Kunal,4
 companion,Gabriel,3
@@ -253,8 +255,8 @@ companion,Ruth,1
 companion,Vanshita,1
 location,Home,97
 location,600 Park Pl,75
-location,Metrograph,50
-location,BAM,28
+location,Metrograph,52
+location,BAM,29
 location,Film Forum,14
 location,Lee and Isabel's Apartment,8
 location,Arverne Cinema,4
@@ -276,10 +278,10 @@ release_decade,1980s,50
 release_decade,1990s,46
 release_decade,1970s,44
 release_decade,1960s,39
-release_decade,2020s,32
+release_decade,2020s,33
 release_decade,1950s,29
 release_decade,2000s,24
-release_decade,1940s,14
-release_decade,1930s,10
+release_decade,1940s,15
+release_decade,1930s,11
 release_decade,2010s,7
 release_decade,1920s,4
